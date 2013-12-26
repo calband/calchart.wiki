@@ -1,4 +1,4 @@
-####Today, 12/24
+####Wednesday, 12/24
 - Send an e-mail to Joe Mak asking about SMA's rules for our computers. One of the main motivations for writing a web-app version of CalChart was to find a way around SMA's regulations, and I'm hoping that Joe may give me some other ideas as to how to do that with the current CalChart.
 
 ####Thursday, 12/26
